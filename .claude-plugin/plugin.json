@@ -1,0 +1,12 @@
+{
+  "name": "quality-dashboard",
+  "displayName": "Quality Dashboard",
+  "version": "0.4.0",
+  "description": "Pane showing quality ratings per dimension: baseline, each round, and the latest scores, read from docs/quality",
+  "author": { "name": "Greg Lum" },
+  "homepage": "https://github.com/greglum/quality-dashboard",
+  "repository": "https://github.com/greglum/quality-dashboard",
+  "license": "MIT",
+  "keywords": ["quality", "pane", "scores", "mod"],
+  "types": "./types/index.d.ts"
+}

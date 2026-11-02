@@ -1,0 +1,15 @@
+{
+  "name": "greglum-claude-mods",
+  "owner": {
+    "name": "Greg Lum"
+  },
+  "metadata": {
+    "description": "A Claude Code pane showing per-dimension quality ratings from docs/quality"
+  },
+  "plugins": [
+    {
+      "name": "quality-dashboard",
+      "source": "./"
+    }
+  ]
+}
